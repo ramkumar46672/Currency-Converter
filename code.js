@@ -160,4 +160,3 @@ const countryList = {
   ZWD: "ZW",
 };
 
-console.log(typeof(countryList))
